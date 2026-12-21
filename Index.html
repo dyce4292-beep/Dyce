@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dyce | Official Website</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #0b0f19;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111827;
+    }
+
+    header h2 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .hero h1 {
+      font-size: 45px;
+      margin-bottom: 20px;
+    }
+
+    .hero span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      color: #aab4c5;
+      line-height: 1.7;
+      max-width: 500px;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 14px 28px;
+      background: #38bdf8;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #111827;
+      color: #aab4c5;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>DYCE</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Welcome to <span>Dyce</span></h1>
+    <p>
+      Welcome to my official website.
+      Discover my digital world, projects
+      and creativity.
+    </p>
+
+    <button onclick="showMessage()">
+      Explore More
+    </button>
+  </section>
+
+  <section class="hero" id="about">
+    <h1>About Dyce</h1>
+    <p>
+      This is my personal website.
+      Built with HTML, CSS and JavaScript.
+    </p>
+  </section>
+
+  <footer>
+    © 2026 Dyce. All Rights Reserved.
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Welcome to Dyce!");
+    }
+  </script>
+
+</body>
+</html>
